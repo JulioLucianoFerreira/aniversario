@@ -1,0 +1,148 @@
+@use 'variables';
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: linear-gradient(180deg, variables.$bg1, variables.$bg2);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    color: variables.$text;
+
+    @media (max-width: 480px) {
+        max-width: 90%;
+    }
+
+
+    header.titulo-pagina {
+        text-align: center;
+        margin-bottom: 20px;
+        
+        h1 {
+            font-size: 2.90rem;
+            font-weight: 700;
+            color: variables.$text;
+
+            @media (max-width: 480px) {
+                font-size: 2rem;
+            }
+
+
+        }
+    }
+
+    .container {
+        text-align: center;
+        width: 100%;
+        max-width: 430px;
+
+        @media (max-width: 480px) {
+            font-size: 20px;
+            max-width: 80%;
+        }
+    }
+
+
+    #contador {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 25px;
+
+        @media (max-width: 480px) {
+            display: block;
+        }
+
+        .contador__container{
+            @media (max-width: 480px) {
+                    width: 200px;
+                }
+            
+            &__numeral {
+                background: variables.$card-bg;
+                border-radius: 12px;
+                width: 90px;
+                padding: 12px;
+                font-weight: bold;
+                color: variables.$text;
+                font-size: 1.5rem;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+
+                @media (max-width: 480px) {
+                    width: 100%;
+                }
+            }
+
+            &__descricao{
+                border-radius: 12px;
+                width: 90px;
+                padding: 12px 10px;
+                color: variables.$text;
+                font-size: 1rem;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-top: -10px;
+
+
+                @media (max-width: 480px) {
+                width: 100%;
+                font-size: 20px;
+                }
+
+            }
+        }
+    }
+
+
+    .imagem-ilustrativa {
+        width: 100%;
+        height: 260px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 28px;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+    }
+
+
+    #confirmar-presenca {
+
+        background: variables.$button;
+        border: none;
+        padding: 16px 18px;
+        width: 100%;
+        border-radius: 12px;
+        color: white;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.2s;
+
+        @media (max-width: 480px) {
+                width: 100%;
+                }
+
+        &:hover {
+            background: variables.$button-hover;
+            transform: translateY(-2px);
+        }
+    }
+}
+
